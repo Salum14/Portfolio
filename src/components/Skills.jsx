@@ -4,7 +4,7 @@ const SKILL_CATEGORIES = [
     items: [
       { name: 'Java' },
       { name: 'Python'},
-      { name: 'React'},
+      { name: 'JavaScript'},
     ],
   },
   {
@@ -12,7 +12,7 @@ const SKILL_CATEGORIES = [
     items: [
       { name: 'FastAPI'},
       { name: 'Spring Boot'},
-      { name: 'Flask'},
+      { name: 'React'},
     ],
   },
   {

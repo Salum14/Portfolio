@@ -31,7 +31,7 @@ function Terminal({ onExit }) {
         } else if (command === "skills") {
             newOutput = `Technical Skills:
             -----------------
-                • Languages: Python, javaScript, Java, SQL 
+                • Languages: Python, javaScript, Java
                 • Frontend: React, HTML, CSS
                 • Backend: Node.js Express.js
                 • Databases: MySQL, PostgresSQL
