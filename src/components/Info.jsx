@@ -18,7 +18,7 @@ export default function Info({ onOpenTerminal }) {
         </div>
         <div className="fact">
           <h4>CURRENTLY</h4>
-          <p>Open to Opportunities</p>
+          <p>Working @ QOC</p>
         </div>
         <div className="fact">
           <h4>FOCUS</h4>

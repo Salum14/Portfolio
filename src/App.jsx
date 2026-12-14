@@ -43,7 +43,7 @@ export default function App() {
       <div className="container identity">
         <h1>Salum Matope</h1>
         <div className="role">
-          Software Engineer | Full-Stack Developer 
+        Full-Stack Developer 
         </div>
       </div>
 
@@ -53,7 +53,7 @@ export default function App() {
         {activeTab === 'info' && <Info onOpenTerminal={() => setTerminalOpen(true)} />}
         {activeTab === 'skills' && <Skills />}
         {activeTab === 'portfolio' && <Portfolio />}
-        {activeTab === 'contact' && <Contact />}
+        {/* {activeTab === 'contact' && <Contact />} */}
         {activeTab === 'resume' && <Resume />}
 
       </main>

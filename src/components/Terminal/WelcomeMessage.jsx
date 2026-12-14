@@ -4,7 +4,7 @@ function WelcomeMessage() {
             <h2>Salum Matope</h2>
 
             <p>
-                Computer Sci Grad | Full Stack Developer | Software Engineer
+                Full Stack Developer 
             </p>
 
             <p>
